@@ -16,10 +16,6 @@ Antes de instalar el proyecto asegúrate de tener instalado:
 - MySQL / MariaDB o SQLite
 - Git
 
-Opcional:
-
-- Docker o Laravel Sail
-
 ---
 
 # Instalación
